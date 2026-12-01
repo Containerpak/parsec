@@ -4,7 +4,7 @@
   "name": "Parsec",
   "description": "Connect to remote computers with low-latency streaming.",
   "version": "3.9.9",
-  "image": "ghcr.io/containerpak/parsec@sha256:021b2c38f765a0a975a58c1849bc6c82c167943775c5ed53c87903cb880a40ad",
+  "image": "ghcr.io/containerpak/parsec@sha256:ea6082b664efbb2535f612ca9af1e4093e38a4aa6334712215a0df11c8d3a8a8",
   "runtime_sources": [
     {
       "name": "parsec_150-104a_amd64.deb",
